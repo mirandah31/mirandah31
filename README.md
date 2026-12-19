@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there! My name is Miranda; I'm currently a computing student at Queen's University :)
+## I'm interested in web and full-stack development.
+## Fun fact: I'm a varsity fencing athlete 🤺
+## Reach me at mirandahong31@gmail.com
 
 <!--
 **mirandah31/mirandah31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
