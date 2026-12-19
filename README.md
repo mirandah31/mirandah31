@@ -1,6 +1,4 @@
-## Hi there! My name is Miranda; I'm currently a computing student at Queen's University :)
-## I'm interested in web and full-stack development.
-## Fun fact: I'm a varsity fencing athlete 🤺
+## Hi there! My name is Miranda; I'm currently a computing student at Queen's University, interested in web and full-stack development.
 ## Reach me at mirandahong31@gmail.com
 
 <!--
